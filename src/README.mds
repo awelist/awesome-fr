@@ -1,10 +1,6 @@
 doc "Awesome" {
-  badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists-fr"),
-    custom("Soutenir le travail ouvert", "https://img.shields.io/badge/Soutenir-le%20travail%20ouvert-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
-    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
-  ]
+  badges []
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists-fr) [![Soutenir le travail ouvert](https://img.shields.io/badge/Soutenir-le%20travail%20ouvert-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | Une collection croissante de listes Awesome organisées qui couvrent la programmation, l’intelligence artificielle, les sciences, la durabilité, les droits numériques et bien plus encore. Le projet vise à informer, à outiller et à rassembler les personnes curieuses.
   |
